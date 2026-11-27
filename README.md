@@ -6,6 +6,8 @@ YouTube Transcript Agent is a Python application that automates the extraction o
 
 The project combines Python, Streamlit, and YouTube Transcript API to provide a simple and accessible interface for processing video transcripts.
 
+https://danaciods-youtube-transcript-agent-app-432x42.streamlit.app/
+
 ## 🚀 Features
 
 - **YouTube Transcript Extraction:** Extract transcripts directly from YouTube videos using their URLs.
